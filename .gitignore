@@ -1,0 +1,20 @@
+.env
+
+# Python sementara
+__pycache__/
+*.py[cod]
+
+# File cadangan
+*.backup
+*.backup*
+
+# Folder sementara skill
+temp_*/
+
+# Hasil produksi lokal
+hasil_audio/
+hasil_video/
+hasil_produksi/
+
+# Video pengujian
+tes_video.mp4
